@@ -20,11 +20,13 @@ This is a basic prototype of "The Last Signal," a survival and exploration game 
 ## Gameplay
 
 *   **Movement:** Use the `ARROW` keys or `WASD` to move your player.
-*   **Objective:** Collect green circles (resources) to replenish your oxygen. Avoid red squares (enemies) which will deplete your health.
+*   **Objective:** Collect green squares (resources) to replenish your oxygen. Avoid red squares (enemies) which will deplete your health.
 *   **Survival:** Your oxygen will constantly deplete. If either your health or oxygen reaches zero, it's game over.
 
 ## Current Features (Prototype)
 
+*   Object-oriented design for Player, Resource, and Enemy.
+*   External configuration for game constants (`config.py`).
 *   Player movement
 *   Oxygen and health stats
 *   Resource collection (replenishes oxygen)

@@ -1,0 +1,37 @@
+# Game Configuration Constants
+
+# Screen dimensions
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+CAPTION = "The Last Signal"
+
+# Colors (RGB)
+WHITE = (255, 255, 255)
+BLACK = (0, 0, 0)
+GREEN = (0, 255, 0)
+RED = (255, 0, 0)
+BLUE = (0, 0, 255)
+YELLOW = (255, 255, 0)
+
+# Player properties
+PLAYER_SIZE = 30
+PLAYER_SPEED = 5
+INITIAL_HEALTH = 100
+INITIAL_OXYGEN = 100
+OXYGEN_DEPLETION_RATE = 0.01
+RESOURCE_OXYGEN_REPLENISH = 10
+ENEMY_DAMAGE = 0.1
+
+# Resource properties
+RESOURCE_SIZE = 20
+INITIAL_RESOURCES = 10
+
+# Enemy properties
+ENEMY_SIZE = 40
+INITIAL_ENEMIES = 3
+ENEMY_MOVE_SPEED = 2
+
+# Game settings
+FPS = 60
+
+
